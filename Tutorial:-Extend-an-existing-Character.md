@@ -46,4 +46,28 @@ We are going to create a new outfit pack for Sayori. For this example, we will u
 
 ![The pose should look something like this.](https://github.com/edave64/dddg-packer/assets/361185/6290a159-e8ee-4ff2-b968-393f14b38d5a)
 
+14) Our pose doesn't have a fixed expression but can use all forward-looking heads from the regular Sayori character. Click on the "Head groups" drop-down and select "dddg.buildin.sayori:straight".
 
+![The pose with the head group selected](https://github.com/edave64/dddg-packer/assets/361185/431e61ca-41f0-4d4b-92f2-ee898cc61977)
+
+15) This is a good point to press "Save changes" at the bottom. Just so we don't accidentally lose anything.
+
+16) We also want to add a leaning pose to, so lets go "Back to style" in the menu, then click "Create pose" again.
+
+17) In the new pose, click "Create Variant pose position", and in the same way in step 12 add "3a.png", "3b.png", "3c.png" and "3d.png".
+
+![The finished pose 2](https://github.com/edave64/dddg-packer/assets/361185/8f7cc548-5328-495a-93c6-e1ea5a7d8f4a)
+
+18) Since these sprites do contain a head, we do not add any Head group to it. With some image editing, you can remove the head from the sprites and fit the "dddg.buildin.sayori:sideways" heads to it, but this is beyond the scope of this tutorial.
+
+19) Save again.
+
+20) Return to the main page of your content pack by clicking the Content pack name ("dark_sayori.lecraftx9.edave64" in our examples) in the very top of the application, the second item in the list. This brings you back to the Pack page. Alternatively you can keep pressing "Back to" in the menu until you are there if you really want to.
+
+![Back to the main screen](https://github.com/edave64/dddg-packer/assets/361185/e8d798d3-8fe5-4ff7-9756-5ce380acc2da)
+
+21) Let's fill out the missing fields. Enter the reddit link from above into the "Source" field, and write whatever you want into the description field.
+
+![The rest of the fields filled in. The description in the image is set as "Liquorice flavored cinnamon bun"](https://github.com/edave64/dddg-packer/assets/361185/6855b774-e745-452a-a6e5-8f1c0ce50511)
+
+22) For the preview image, click on "Add image", then the "..." button next to the "Image path" field. 
