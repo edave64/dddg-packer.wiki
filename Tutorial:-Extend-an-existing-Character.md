@@ -18,6 +18,32 @@ We are going to create a new outfit pack for Sayori. For this example, we will u
 
 ![Finder with the content pack folder open. It contains the index.json and repo.json, as well as several images we copied into it](https://github.com/edave64/dddg-packer/assets/361185/0e089375-311c-432a-bdef-8f6ba1204eb6)
 
+7) Now click "Extend Sayori" in the menu on the right.
 
+![The character extension screen](https://github.com/edave64/dddg-packer/assets/361185/d628942e-7500-41ee-9429-d864f8215afd)
+
+8) We don't actually want to extend any existing style of Sayori's, but add our own. Click on "Add style group". In the screen that opens, set the id to "dark" (Or any other valid id. Technically, you can also just keep the one packer auto-generates, but a non-speaking name can get confusing later)
+
+![The style group screen with the ID "dark" set](https://github.com/edave64/dddg-packer/assets/361185/7c673c47-5add-4eaf-9abe-df11d192dcb5)
+
+9) Click on the "default" Style. Since our outfit doesn't have any configuration like eye color and hair style some other characters have, we don't have to worry about anything else on that screen.
+
+![The page of the default style of the dark style group](https://github.com/edave64/dddg-packer/assets/361185/0b07f8c6-955c-4fac-a697-3072a0ec7fbc)
+
+10) Click "Create pose" in the menu.
+
+11) Click the "Create Left pose position" button.
+
+![Our new pose with the left position created](https://github.com/edave64/dddg-packer/assets/361185/fa2cca23-6614-412e-bf67-d5c23c35f938)
+
+12) Click "Add variation". In the dialog that opens, select "1l.png" and "2l.png", as those are our "Left" images. Then click "confirm".
+
+![Selecting the files "1l.png" and "2l.png"](https://github.com/edave64/dddg-packer/assets/361185/bb2ac560-b65c-4a32-a415-4bb133a3fb46)
+
+13) Do the same with "Create Right pose position" and the images "1r.png" and "2r.png".
+
+13) Do the same again with "Create Variant pose position" and the image "E.png".
+
+![The pose should look something like this.](https://github.com/edave64/dddg-packer/assets/361185/6290a159-e8ee-4ff2-b968-393f14b38d5a)
 
 
