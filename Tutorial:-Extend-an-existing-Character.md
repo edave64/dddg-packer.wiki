@@ -70,4 +70,32 @@ We are going to create a new outfit pack for Sayori. For this example, we will u
 
 ![The rest of the fields filled in. The description in the image is set as "Liquorice flavored cinnamon bun"](https://github.com/edave64/dddg-packer/assets/361185/6855b774-e745-452a-a6e5-8f1c0ce50511)
 
-22) For the preview image, click on "Add image", then the "..." button next to the "Image path" field. 
+22) For the preview image, click on "Add image", then the "..." button next to the "Image path" field. In the window that opens, select "3a.png", or any other of the 3-images, since they have a head and so are good to present the pack. Then click confirm.
+
+![The file selector](https://github.com/edave64/dddg-packer/assets/361185/04532dfb-e559-4148-a8ca-46a6b9a8ce66)
+
+23) Press save changes.
+
+![The finished pack](https://github.com/edave64/dddg-packer/assets/361185/04524c9a-b118-41f9-99b2-c2bb859bf50e)
+
+24) Open DDDG Desktop version.
+
+25) Add Sayori to the scene.
+
+26) Select Sayori, click on "Style" and then "Search in content packs"
+
+27) In that list, the content pack we made should now be available with the status "Installed".
+
+!["Dark Sayori" is at the top of the list](https://github.com/edave64/dddg-packer/assets/361185/a5ff8ab3-3533-4cbf-94f9-71d617a80ed4)
+
+28) Select it, then click "Activate". (WARNING: Clicking "Remove locally" will mark your content pack for deletion! If you happen to click it accidentally, keep the DDDG open. It only actually deletes packs you restart it. Go into the content pack folder and look for a file called ".incomplete". This file marks the pack for deletion. Delete the ".incomplete" file and DDDG won't delete the pack. Remember also to keep backups)
+
+![Dark Sayori activated](https://github.com/edave64/dddg-packer/assets/361185/402c791b-30ac-45d2-a30e-948bbd29d4dd)
+
+29) Leave that dialog. At the end of Sayori's style list, select the new style.
+
+30) Have fun :)
+
+![A finished dialog with the new pack](https://github.com/edave64/dddg-packer/assets/361185/7dc3d0b1-585e-4094-829c-a637a27d56a5)
+
+
