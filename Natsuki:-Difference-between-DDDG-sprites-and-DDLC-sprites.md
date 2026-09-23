@@ -1,0 +1,13 @@
+Doki Doki Dialog Generator uses a different version for Natsuki's sprites.
+
+Essentially, in DDDG, all of Natsuki's hair has been moved to her head-sprites and removed/painted over in her body sprites, while most of her neck has been moved from the head sprites to the body sprites.
+
+These changes can be annoying to accomodate, but vastly improve the flexibility of her sprites. E.g. base DDLC required two sets of head sprites for when she turns away her head, because the heads contain part of her uniform. (See [2ta.png](https://github.com/SecondThundeR/DokiDoki-RenPy/blob/60cac160ddb06b85263f9ed8d5ff361937792332/ddlc-renpy-project/game/images/natsuki/2ta.png) and [2bta.png](https://github.com/SecondThundeR/DokiDoki-RenPy/blob/60cac160ddb06b85263f9ed8d5ff361937792332/ddlc-renpy-project/game/images/natsuki/2bta.png) in the base game)
+
+In DDDG's format, all of Natsuki's poses are compatible with all of her heads. Also, since her hair is fully contained in the head sprites, content packs are able to add new hairstyles for Natsuki that are compatible with all existing outfit content packs.
+
+| DDLC | DDDG | Difference |
+| ---- | ---- | -----------|
+| <img width="239" height="509" alt="image" src="https://github.com/user-attachments/assets/849be4fe-fe3c-45a7-8f15-c19e2dc98f6e" /> | <img width="239" height="509" alt="image" src="https://github.com/user-attachments/assets/1c167ad7-cc6c-4ebc-a3bd-15de233fcd3d" /> | <img width="239" height="509" alt="image" src="https://github.com/user-attachments/assets/3a6df483-9499-4ae6-a8d1-b0cb77569552" /> |
+| Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  |
