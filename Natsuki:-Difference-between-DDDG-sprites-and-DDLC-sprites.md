@@ -19,3 +19,4 @@ In DDDG's format, all of Natsuki's poses are compatible with all of her heads. A
 | DDLC | DDDG | Difference |
 | ---- | ---- | -----------|
 | <img width="362" height="280" alt="image" src="https://github.com/user-attachments/assets/b406c463-968d-4c79-8d8c-f2d685d9a8a5" /> | <img width="362" height="280" alt="image" src="https://github.com/user-attachments/assets/c16f6db3-b053-47a9-b18e-4d1f946e0645" /> | <img width="362" height="280" alt="image" src="https://github.com/user-attachments/assets/9e2725d7-49b5-4cb7-8233-bc96b5deed7b" /> |
+| <img width="314" height="282" alt="image" src="https://github.com/user-attachments/assets/db73b01e-be59-47c7-a235-2ff84d4747b7" /> | <img width="314" height="282" alt="image" src="https://github.com/user-attachments/assets/06605fe7-2e01-4890-a22e-6f14454056e6" /> | <img width="314" height="282" alt="image" src="https://github.com/user-attachments/assets/5f60df0e-cd1f-4309-915c-04ab21d03384" />
