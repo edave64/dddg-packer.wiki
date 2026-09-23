@@ -9,5 +9,5 @@ In DDDG's format, all of Natsuki's poses are compatible with all of her heads. A
 | DDLC | DDDG | Difference |
 | ---- | ---- | -----------|
 | <img width="239" height="509" alt="image" src="https://github.com/user-attachments/assets/849be4fe-fe3c-45a7-8f15-c19e2dc98f6e" /> | <img width="239" height="509" alt="image" src="https://github.com/user-attachments/assets/1c167ad7-cc6c-4ebc-a3bd-15de233fcd3d" /> | <img width="239" height="509" alt="image" src="https://github.com/user-attachments/assets/3a6df483-9499-4ae6-a8d1-b0cb77569552" /> |
-| Content Cell  | Content Cell  | Content Cell  |
+| <img width="318" height="495" alt="image" src="https://github.com/user-attachments/assets/b7ad273b-e962-4b96-b208-79e1df2a89e2" /> | <img width="318" height="495" alt="image" src="https://github.com/user-attachments/assets/a2976183-63df-4de3-a904-b2797566098e" /> | <img width="318" height="495" alt="image" src="https://github.com/user-attachments/assets/ed454cbc-3957-44bc-8c90-b35b7d076132" /> |
 | Content Cell  | Content Cell  | Content Cell  |
